@@ -41,10 +41,16 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
-        <!-- Test app ID: no Android app is registered in AdMob yet. Replace when Android ships. -->
+        <!-- The AdMob app ID for the Android app. Paired with
+             AdService._liveRewardedAndroid: both must come from the same AdMob
+             app, or the SDK throws at startup. Note the separators differ: an
+             app ID uses '~', an ad unit id uses '/'.
+
+             The SDK crashes the app on launch if this key is missing, so it
+             must never simply be deleted. -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-3670812631941435~5310903475" />
     </application>
     <!-- Required to query activities that can process text, see:
          https://developer.android.com/training/package-visibility and

@@ -142,7 +142,7 @@ class _HomePageState extends State<HomePage> {
     final accepted = await showAppConfirmDialog(
       context: context,
       title: l10n.updateAvailableTitle,
-      message: l10n.updateAvailableMessage(update.version),
+      message: l10n.updateAvailableMessageForStore(update.version),
       confirmLabel: l10n.updateAvailableConfirm,
       cancelLabel: l10n.updateAvailableDismiss,
       icon: Icons.system_update_alt,

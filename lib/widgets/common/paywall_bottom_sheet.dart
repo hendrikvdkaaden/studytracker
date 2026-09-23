@@ -503,7 +503,7 @@ class _PaywallBottomSheetState extends ConsumerState<_PaywallBottomSheet> {
           ),
           const SizedBox(height: 10),
           Text(
-            l10n.paywallDisclaimerText,
+            l10n.paywallDisclaimerTextForStore,
             style: TextStyle(
               fontSize: 11,
               color: context.colors.textTertiary,

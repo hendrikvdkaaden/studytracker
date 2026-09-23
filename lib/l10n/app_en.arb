@@ -420,6 +420,14 @@
       }
     }
   },
+  "updateAvailableMessagePlay": "Version {version} is ready on Google Play.",
+  "@updateAvailableMessagePlay": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
   "updateAvailableConfirm": "Update now",
   "updateAvailableDismiss": "Later",
   "onboardingSessionReminder": "Session reminder",
@@ -456,6 +464,7 @@
   "paywallCtaButton": "UPGRADE TO PREMIUM",
   "paywallRestorePurchases": "Restore Purchases",
   "paywallDisclaimerText": "Auto-renews until cancelled. Manage in your Apple ID settings.",
+  "paywallDisclaimerTextPlay": "Auto-renews until cancelled. Manage in your Google Play settings.",
   "paywallTermsOfUse": "Terms of Use",
   "paywallPrivacyPolicy": "Privacy Policy",
   "paywallLegalSeparator": " · ",
@@ -469,6 +478,7 @@
   "profileUpgradeSubtitle": "Unlock all features",
   "profileUpgradeButton": "Upgrade",
   "profileManageSubscription": "Manage your subscription via the App Store settings.",
+  "profileManageSubscriptionPlay": "Manage your subscription via the Google Play settings.",
   "autoPlanErrorNoAvailableDays": "No available days found before the deadline.",
   "autoPlanSuccessSnack": "{count, plural, =1{1 session planned!} other{{count} sessions planned!}}",
   "@autoPlanSuccessSnack": {

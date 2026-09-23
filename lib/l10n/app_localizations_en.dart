@@ -1017,6 +1017,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String updateAvailableMessagePlay(String version) {
+    return 'Version $version is ready on Google Play.';
+  }
+
+  @override
   String get updateAvailableConfirm => 'Update now';
 
   @override
@@ -1090,6 +1095,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Auto-renews until cancelled. Manage in your Apple ID settings.';
 
   @override
+  String get paywallDisclaimerTextPlay =>
+      'Auto-renews until cancelled. Manage in your Google Play settings.';
+
+  @override
   String get paywallTermsOfUse => 'Terms of Use';
 
   @override
@@ -1128,6 +1137,10 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get profileManageSubscription =>
       'Manage your subscription via the App Store settings.';
+
+  @override
+  String get profileManageSubscriptionPlay =>
+      'Manage your subscription via the Google Play settings.';
 
   @override
   String get autoPlanErrorNoAvailableDays =>

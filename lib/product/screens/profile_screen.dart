@@ -873,8 +873,8 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen>
     final isPremium = await ref.read(subscriptionServiceProvider).isPremium();
     if (!mounted) return;
     if (isPremium) {
-      // Send subscribers straight to Apple's subscription settings instead of
-      // a toast telling them where to look.
+      // Send subscribers straight to the store's own subscription settings
+      // instead of a toast telling them where to look.
       await LegalLinks.open(LegalLinks.manageSubscriptions);
     } else {
       final purchased = await showPaywallBottomSheet(context);

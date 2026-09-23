@@ -1840,6 +1840,12 @@ abstract class AppLocalizations {
   /// **'Version {version} is ready in the App Store.'**
   String updateAvailableMessage(String version);
 
+  /// No description provided for @updateAvailableMessagePlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Version {version} is ready on Google Play.'**
+  String updateAvailableMessagePlay(String version);
+
   /// No description provided for @updateAvailableConfirm.
   ///
   /// In en, this message translates to:
@@ -1972,6 +1978,12 @@ abstract class AppLocalizations {
   /// **'Auto-renews until cancelled. Manage in your Apple ID settings.'**
   String get paywallDisclaimerText;
 
+  /// No description provided for @paywallDisclaimerTextPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-renews until cancelled. Manage in your Google Play settings.'**
+  String get paywallDisclaimerTextPlay;
+
   /// No description provided for @paywallTermsOfUse.
   ///
   /// In en, this message translates to:
@@ -2049,6 +2061,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Manage your subscription via the App Store settings.'**
   String get profileManageSubscription;
+
+  /// No description provided for @profileManageSubscriptionPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage your subscription via the Google Play settings.'**
+  String get profileManageSubscriptionPlay;
 
   /// No description provided for @autoPlanErrorNoAvailableDays.
   ///

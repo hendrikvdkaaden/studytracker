@@ -18,6 +18,15 @@ class AdService {
   static const String _liveRewardedIos =
       'ca-app-pub-3670812631941435/2056376133';
 
+  /// Live rewarded unit for the Android app.
+  ///
+  /// Paired with the APPLICATION_ID in
+  /// android/app/src/main/AndroidManifest.xml -- both must belong to the same
+  /// AdMob app or every request fails at runtime. test/admob_configuration_test.dart
+  /// asserts that pairing.
+  static const String _liveRewardedAndroid =
+      'ca-app-pub-3670812631941435/3467428059';
+
   /// Flip to true to force test ads while developing. Clicking a live ad
   /// yourself is the quickest way to get an AdMob account suspended, so switch
   /// this on before testing the paywall by hand.
@@ -31,9 +40,23 @@ class AdService {
     if (useTestAds) {
       return Platform.isIOS ? _testRewardedIos : _testRewardedAndroid;
     }
-    // Android has no AdMob app registered yet, so it stays on the test unit.
-    return Platform.isIOS ? _liveRewardedIos : _testRewardedAndroid;
+    final live = Platform.isIOS ? _liveRewardedIos : _liveRewardedAndroid;
+    // A platform with no live unit configured falls back to the test one
+    // rather than requesting an empty id, which the SDK rejects outright.
+    // That keeps the ad flow working end to end on a platform that has not
+    // been registered in AdMob yet.
+    if (live.isEmpty) {
+      return Platform.isIOS ? _testRewardedIos : _testRewardedAndroid;
+    }
+    return live;
   }
+
+  /// Whether this build serves real ads. False while a platform still falls
+  /// back to a test unit, which is worth surfacing before a store release:
+  /// test ads pay nothing.
+  static bool get servingLiveAds =>
+      !useTestAds &&
+      (Platform.isIOS ? _liveRewardedIos : _liveRewardedAndroid).isNotEmpty;
 
   /// Initialises the SDK. Consent is gathered separately, on the first ad
   /// load, because the consent form is a dialog and needs a stable screen to

@@ -1,0 +1,16 @@
+# Copy to android/key.properties and fill in. That file is gitignored: the
+# keystore and its passwords must never be committed.
+#
+# Generate the upload keystore first (once, and keep the backup somewhere
+# safe -- losing it means never being able to update the app on Play again):
+#
+#   keytool -genkey -v -keystore ~/upload-keystore.jks \
+#     -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+# storeFile is resolved relative to the android/ directory, so an absolute
+# path is the simplest choice.
+
+storeFile=/Users/you/upload-keystore.jks
+storePassword=
+keyAlias=upload
+keyPassword=

@@ -1,12 +1,13 @@
 import 'dart:io';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
 
 import 'settings_service.dart';
 
 class SubscriptionService {
   static const _iosApiKey = 'appl_PDczFarlErpoWohPpKQUVFjTVBm';
-  static const _androidApiKey = '';
+  static const _androidApiKey = 'goog_mjjLQRriLhCKTjxGbBIANwvrxgF';
   static const _entitlementId = 'premium';
   static const int freeGoalLimit = 3;
   static const int freeSubjectLimit = 3;
@@ -55,10 +56,15 @@ class SubscriptionService {
 
   Future<bool> purchase(Package package) async {
     try {
-      final info = await Purchases.purchasePackage(package);
-      return info.entitlements.active.containsKey(_entitlementId);
-    } on PurchasesErrorCode catch (e) {
-      if (e == PurchasesErrorCode.purchaseCancelledError) return false;
+      final result = await Purchases.purchase(PurchaseParams.package(package));
+      return result.customerInfo.entitlements.active
+          .containsKey(_entitlementId);
+    } on PlatformException catch (e) {
+      // The SDK reports every failure as a PlatformException; the error code
+      // inside says which. A cancelled sheet is the user changing their mind,
+      // not an error, so it must not reach the paywall's error message.
+      final code = PurchasesErrorHelper.getErrorCode(e);
+      if (code == PurchasesErrorCode.purchaseCancelledError) return false;
       rethrow;
     }
   }

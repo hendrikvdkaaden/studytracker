@@ -13,13 +13,13 @@ import '../../services/notification_service.dart';
 import '../../services/settings_service.dart';
 import '../../services/study_session_repository.dart';
 import '../../utils/l10n_extension.dart';
-import '../../widgets/goal_details_modern/actions/goal_details_app_bar.dart';
-import '../../widgets/goal_details_modern/info/goal_info_edit_modal.dart';
+import '../../widgets/goal_details/actions/goal_details_app_bar.dart';
+import '../../widgets/goal_details/info/goal_info_edit_modal.dart';
 import '../../widgets/add_goal/pickers/auto_plan_wizard_modal.dart';
 import '../../widgets/add_goal/pickers/study_session_picker_modal.dart';
 import '../../widgets/add_goal/pickers/time_picker_modal.dart';
 import '../../widgets/common/app_dialog.dart';
-import '../../widgets/common/premium_gate_bottom_sheet.dart';
+import '../../widgets/premium/premium_gate_bottom_sheet.dart';
 import '../templates/goal_details_template.dart';
 
 class GoalDetailsScreen extends ConsumerStatefulWidget {

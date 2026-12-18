@@ -2,7 +2,7 @@ import 'package:confetti/confetti.dart';
 import 'package:deadly/l10n/app_localizations.dart';
 import 'package:deadly/services/streak_freeze_service.dart';
 import 'package:deadly/theme/app_theme_extension.dart';
-import 'package:deadly/widgets/common/streak_celebration_dialog.dart';
+import 'package:deadly/widgets/streak/streak_celebration_dialog.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';

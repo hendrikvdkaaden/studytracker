@@ -1,7 +1,7 @@
 import 'package:deadly/l10n/app_localizations.dart';
 import 'package:deadly/models/day_status.dart';
 import 'package:deadly/theme/app_theme_extension.dart';
-import 'package:deadly/widgets/deadlines/cards/study_consistency_card.dart';
+import 'package:deadly/widgets/dashboard/cards/study_consistency_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';

@@ -1,5 +1,5 @@
 import 'package:deadly/theme/app_theme_extension.dart';
-import 'package:deadly/widgets/common/streak_badge.dart';
+import 'package:deadly/widgets/streak/streak_badge.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import '../models/goal.dart';
 import 'l10n_extension.dart';
 
+/// Icon, colour and label for each [GoalType], in one place so every screen
+/// shows a type the same way.
 class GoalTypeHelper {
   static IconData getIconForType(GoalType type) {
     switch (type) {
@@ -24,24 +26,26 @@ class GoalTypeHelper {
     }
   }
 
-  static String getLabel(GoalType type) {
+  /// Base colour for a goal type. A MaterialColor, so callers can pick a
+  /// shade for the light and dark variants of a card.
+  static MaterialColor getColor(GoalType type) {
     switch (type) {
       case GoalType.exam:
-        return 'Exam';
+        return Colors.deepPurple;
       case GoalType.test:
-        return 'Test';
+        return Colors.teal;
       case GoalType.assignment:
-        return 'Assignment';
+        return Colors.indigo;
       case GoalType.presentation:
-        return 'Presentation';
+        return Colors.orange;
       case GoalType.project:
-        return 'Project';
+        return Colors.purple;
       case GoalType.paper:
-        return 'Paper';
+        return Colors.cyan;
       case GoalType.quiz:
-        return 'Quiz';
+        return Colors.pink;
       case GoalType.other:
-        return 'Other';
+        return Colors.grey;
     }
   }
 

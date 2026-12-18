@@ -15,7 +15,7 @@ import '../../theme/app_theme_extension.dart';
 import '../../utils/l10n_extension.dart';
 import '../../utils/legal_links.dart';
 import '../../widgets/common/app_dialog.dart';
-import '../../widgets/common/paywall_bottom_sheet.dart';
+import '../../widgets/premium/paywall_bottom_sheet.dart';
 import '../../widgets/profile/add_subject_modal.dart';
 import '../../widgets/profile/edit_name_dialog.dart';
 import '../templates/profile_template.dart';

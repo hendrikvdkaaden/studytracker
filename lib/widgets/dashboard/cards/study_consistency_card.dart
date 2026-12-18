@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../models/day_status.dart';
 import '../../../theme/app_theme_extension.dart';
-import '../../common/streak_badge.dart';
+import '../../streak/streak_badge.dart';
 import '../../../utils/l10n_extension.dart';
 import 'day_status_circle.dart';
 

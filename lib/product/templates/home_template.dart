@@ -5,7 +5,7 @@ import '../../theme/app_theme_extension.dart';
 import '../../utils/l10n_extension.dart';
 import '../../widgets/home/date_selector.dart';
 import '../../widgets/home/home_section_header.dart';
-import '../../widgets/home/deadline_card.dart';
+import '../../widgets/home/home_deadline_card.dart';
 import '../../widgets/home/session_item.dart';
 
 class HomeTemplate extends StatelessWidget {

@@ -4,7 +4,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/common/app_switch.dart';
 import '../../theme/app_theme_extension.dart';
 import '../../utils/l10n_extension.dart';
-import '../../widgets/common/premium_icon.dart';
+import '../../widgets/premium/premium_icon.dart';
 import '../../widgets/profile/subjects_section.dart';
 
 class ProfileTemplate extends StatelessWidget {

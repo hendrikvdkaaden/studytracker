@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../theme/app_theme_extension.dart';
 import '../../utils/format_helpers.dart';
-import '../common/streak_badge.dart';
+import '../streak/streak_badge.dart';
 
 class DateSelector extends StatefulWidget {
   /// Current study streak, shown beside the month. 0 hides the badge.

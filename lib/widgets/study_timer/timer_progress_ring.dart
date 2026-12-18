@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 
 import '../../theme/app_theme_extension.dart';
-import '../goal_details_modern/progress/progress_circle.dart';
+import '../goal_details/progress/progress_circle.dart';
 import 'timer_controls.dart';
 
 /// A progress ring around the timer that breathes while the session runs.

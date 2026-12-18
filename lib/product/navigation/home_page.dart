@@ -14,7 +14,7 @@ import '../screens/dashboard_screen.dart';
 import '../screens/profile_screen.dart';
 import '../../widgets/common/app_dialog.dart';
 import '../../widgets/common/pending_value_listener.dart';
-import '../../widgets/common/streak_celebration_dialog.dart';
+import '../../widgets/streak/streak_celebration_dialog.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});

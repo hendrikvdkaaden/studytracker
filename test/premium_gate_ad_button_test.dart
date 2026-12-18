@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:deadly/l10n/app_localizations.dart';
 import 'package:deadly/theme/app_theme_extension.dart';
-import 'package:deadly/widgets/common/premium_gate_bottom_sheet.dart';
+import 'package:deadly/widgets/premium/premium_gate_bottom_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';

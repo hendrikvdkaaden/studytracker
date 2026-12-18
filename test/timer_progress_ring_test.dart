@@ -1,6 +1,6 @@
 import 'package:deadly/l10n/app_localizations.dart';
 import 'package:deadly/theme/app_theme_extension.dart';
-import 'package:deadly/widgets/goal_details_modern/progress/progress_circle.dart';
+import 'package:deadly/widgets/goal_details/progress/progress_circle.dart';
 import 'package:deadly/widgets/study_timer/timer_controls.dart';
 import 'package:deadly/widgets/study_timer/timer_display.dart';
 import 'package:deadly/widgets/study_timer/timer_progress_ring.dart';

@@ -18,7 +18,7 @@ import '../../widgets/add_goal/pickers/auto_plan_wizard_modal.dart';
 import '../../widgets/add_goal/pickers/study_session_picker_modal.dart';
 import '../../widgets/add_goal/pickers/time_picker_modal.dart';
 import '../../widgets/common/app_dialog.dart';
-import '../../widgets/common/premium_gate_bottom_sheet.dart';
+import '../../widgets/premium/premium_gate_bottom_sheet.dart';
 import '../templates/add_goal_template.dart';
 
 class AddGoalScreen extends ConsumerStatefulWidget {

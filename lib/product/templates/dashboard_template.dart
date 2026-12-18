@@ -3,12 +3,12 @@ import '../../models/goal.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_theme_extension.dart';
 import '../../utils/l10n_extension.dart';
-import '../../widgets/deadlines/cards/overdue_goal_card.dart';
-import '../../widgets/deadlines/cards/upcoming_goal_card.dart';
-import '../../widgets/deadlines/cards/completed_goal_card.dart';
+import '../../widgets/dashboard/cards/overdue_goal_card.dart';
+import '../../widgets/dashboard/cards/upcoming_goal_card.dart';
+import '../../widgets/dashboard/cards/completed_goal_card.dart';
 import '../../models/day_status.dart';
-import '../../widgets/deadlines/cards/study_consistency_card.dart';
-import '../../widgets/deadlines/goal_carousel.dart';
+import '../../widgets/dashboard/cards/study_consistency_card.dart';
+import '../../widgets/dashboard/goal_carousel.dart';
 
 class DashboardTemplate extends StatelessWidget {
   final Map<int, DayStatus> weeklyConsistency;

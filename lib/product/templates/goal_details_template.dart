@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 import '../../models/goal.dart';
 import '../../models/study_session.dart';
 import '../../services/settings_service.dart';
-import '../../widgets/goal_details_modern/info/goal_info_card.dart';
-import '../../widgets/goal_details_modern/info/deadline_card.dart';
-import '../../widgets/goal_details_modern/progress/progress_section_header.dart';
-import '../../widgets/goal_details_modern/progress/progress_circle.dart';
-import '../../widgets/goal_details_modern/actions/action_buttons.dart';
-import '../../widgets/goal_details_modern/sessions/planned_sessions_section.dart';
+import '../../widgets/goal_details/info/goal_info_card.dart';
+import '../../widgets/goal_details/info/deadline_card.dart';
+import '../../widgets/goal_details/progress/progress_section_header.dart';
+import '../../widgets/goal_details/progress/progress_circle.dart';
+import '../../widgets/goal_details/actions/action_buttons.dart';
+import '../../widgets/goal_details/sessions/planned_sessions_section.dart';
 
 /// Layout template for the goal details screen
 class GoalDetailsTemplate extends StatelessWidget {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../widgets/common/paywall_bottom_sheet.dart';
+import '../../widgets/premium/paywall_bottom_sheet.dart';
 
 /// Thin wrapper that immediately opens the paywall as a bottom sheet
 /// and pops itself when done. Kept for any future deep-link / push usage.

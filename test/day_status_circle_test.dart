@@ -1,6 +1,6 @@
 import 'package:deadly/models/day_status.dart';
 import 'package:deadly/theme/app_theme_extension.dart';
-import 'package:deadly/widgets/deadlines/cards/day_status_circle.dart';
+import 'package:deadly/widgets/dashboard/cards/day_status_circle.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

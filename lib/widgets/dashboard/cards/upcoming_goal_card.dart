@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import '../../../models/goal.dart';
 import '../../../theme/app_theme_extension.dart';
 import '../../../services/settings_service.dart';
-import '../../../utils/goal_helpers.dart';
 import '../../../utils/goal_type_helper.dart';
 import '../../../utils/format_helpers.dart';
 
@@ -35,7 +34,7 @@ class UpcomingGoalCard extends StatelessWidget {
     final daysLeft = _getDaysLeft();
     final progress = _progressPercentage;
     final percentage = (progress * 100).toInt();
-    final typeColor = GoalHelpers.getGoalColor(goal.type);
+    final typeColor = GoalTypeHelper.getColor(goal.type);
     final subjectColor = SettingsService.colorForSubject(goal.subject);
     final formatTime = FormatHelpers.formatTime;
     final formatDate = FormatHelpers.formatDate;

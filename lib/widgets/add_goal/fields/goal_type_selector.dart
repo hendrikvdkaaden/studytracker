@@ -92,7 +92,7 @@ class GoalTypeSelector extends StatelessWidget {
                     ),
                     const SizedBox(width: 6),
                     Text(
-                      GoalTypeHelper.getLabel(type),
+                      GoalTypeHelper.getLocalizedLabel(context, type),
                       style: TextStyle(
                         fontSize: 13,
                         fontWeight: FontWeight.w600,

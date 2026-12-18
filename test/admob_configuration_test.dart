@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:deadly/services/ad_service.dart';
 
 /// AdMob's two Android identifiers live in different files -- the app ID in
 /// the manifest, the rewarded unit id in AdService -- and the SDK fails at
@@ -45,6 +46,26 @@ String _liveRewardedAndroid() {
 }
 
 void main() {
+  test('a debug run never reaches a live ad unit', () {
+    expect(
+      AdService.useTestAds,
+      isTrue,
+      reason: 'Clicking a live ad while testing by hand can get the AdMob '
+          'account suspended, so a non-release run must always use test ads.',
+    );
+  });
+
+  test('a release build serves live ads unless USE_TEST_ADS is set', () {
+    final source = File('lib/services/ad_service.dart').readAsStringSync();
+    expect(
+      source,
+      contains("useTestAds =\n      !kReleaseMode || "
+          "bool.fromEnvironment('USE_TEST_ADS');"),
+      reason: 'Test ads pay nothing, so a release may only get them from an '
+          'explicit --dart-define=USE_TEST_ADS=true, never from the default.',
+    );
+  });
+
   test('the Android AdMob app id is a well-formed app id', () {
     final appId = _manifestAppId();
     expect(

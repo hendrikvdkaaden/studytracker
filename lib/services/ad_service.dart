@@ -27,10 +27,14 @@ class AdService {
   static const String _liveRewardedAndroid =
       'ca-app-pub-3670812631941435/3467428059';
 
-  /// Flip to true to force test ads while developing. Clicking a live ad
-  /// yourself is the quickest way to get an AdMob account suspended, so switch
-  /// this on before testing the paywall by hand.
-  static const bool useTestAds = false;
+  /// True for every debug and profile run, and for a release built with
+  /// --dart-define=USE_TEST_ADS=true. Clicking a live ad yourself is the
+  /// quickest way to get an AdMob account suspended, so testing the paywall by
+  /// hand must never reach a live unit, and neither may a build that goes to
+  /// paid or recruited testers. A release without the define serves live ads,
+  /// so a store release cannot ship test ads by a forgotten flip.
+  static const bool useTestAds =
+      !kReleaseMode || bool.fromEnvironment('USE_TEST_ADS');
 
   static bool _initialised = false;
   static bool _consentGathered = false;
